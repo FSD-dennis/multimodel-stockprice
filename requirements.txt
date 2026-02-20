@@ -1,0 +1,9 @@
+beautifulsoup4>=4.12
+numpy>=1.26
+pandas>=2.1
+pandas-market-calendars>=4.4
+PyYAML>=6.0
+requests>=2.31
+scikit-learn>=1.4
+tabulate>=0.9
+yfinance>=0.2.40

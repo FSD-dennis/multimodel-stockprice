@@ -1,0 +1,16 @@
+{
+  "classification_metrics_path": "/Users/dennis/Desktop/src/multimodel-stock-price/project/data/model_outputs/classification_metrics.csv",
+  "regression_metrics_path": "/Users/dennis/Desktop/src/multimodel-stock-price/project/data/model_outputs/regression_metrics.csv",
+  "coefficients_path": "/Users/dennis/Desktop/src/multimodel-stock-price/project/data/model_outputs/coefficients.csv",
+  "failure_cases_path": "/Users/dennis/Desktop/src/multimodel-stock-price/project/data/model_outputs/failure_cases.csv",
+  "classification_targets": [
+    "target_dir_1d",
+    "target_dir_3d",
+    "target_dir_7d"
+  ],
+  "regression_targets": [
+    "target_ret_1d",
+    "target_ret_3d",
+    "target_ret_7d"
+  ]
+}
